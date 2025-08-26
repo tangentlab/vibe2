@@ -9,11 +9,11 @@ This project is a **Next.js portfolio** showcasing interactive web demos built w
 - **Rotating 3D Cube Demo**
   An interactive 3D object that users can rotate and transform into different shapes (cube, sphere, cone, cylinder, torus, tetrahedron) using mouse or touch input. Clicking the object cycles through the shapes.
 
-- **Particle Mouse Effect Demo**
-  A real-time particle system where 3D particles follow the user's mouse movements, creating a dynamic and visually engaging effect.
+- **Underwater Fish School Simulation**
+  An immersive underwater experience featuring a school of 100 individual 3D fish with sophisticated flocking behavior. Fish exhibit realistic swimming patterns including separation, alignment, and cohesion. Users can toggle between two interactive modes using the spacebar: "Feeding Time" (attraction mode) where fish gather around the cursor, and "Predator Alert" (repulsion mode) where fish scatter. The scene features a realistic underwater environment with gradient backgrounds, atmospheric fog, filtered lighting, and dynamic fish coloring that responds to proximity and behavior mode. Each fish is rendered as an individual mesh with three distinct species types (brown, blue, and gray) and natural swimming animations.
 
-- **3D Landscape with Trees Demo**
-  A procedurally generated 3D landscape featuring trees and rocks. Users can interact with the scene by clicking on trees to "collect wood," which updates a score counter. The scene includes basic camera controls for navigation.
+- **Timed Resource Collection Game**
+  A procedurally generated 3D landscape featuring trees and rocks with a 15-second timer-based gameplay system. Players can collect wood by clicking on trees (which convert to log piles) and collect rocks by clicking on them (which break into animated fragments with physics). The game tracks both wood and rock collection separately, displays a real-time countdown timer, and shows a comprehensive end-game panel with individual and total scores. The scoring system includes dynamic feedback messages based on performance, and features a "Play Again" button for restarting the experience.
 
 - **Audio Analyzer Demo**
   An audio analysis tool that allows users to upload an audio file. The app analyzes the file's properties (duration, sample rate, channels, dynamic range, etc.), provides feedback and suggestions for improvement, and visualizes the waveform.
@@ -26,6 +26,10 @@ This project is a **Next.js portfolio** showcasing interactive web demos built w
 - **Consistent Navigation**: All demo pages include a "Back to Home" button for seamless navigation between demos
 - **Responsive Design**: All demos are optimized for both desktop and mobile interactions
 - **Interactive UI**: Hover effects, tooltips, and visual feedback enhance user engagement
+- **Real-time Interactions**: Advanced mouse/cursor interactions with immediate visual feedback
+- **Game Mechanics**: Timer-based gameplay, scoring systems, and dynamic end-game panels
+- **Immersive Environments**: Atmospheric effects like underwater fog, lighting, and particle physics
+- **Behavioral Animations**: Sophisticated AI-like behaviors including flocking, physics simulations, and state-based responses
 - **Performance Optimized**: Efficient 3D rendering and cleanup for smooth performance across devices
 
 ## Technologies Used
